@@ -13,14 +13,11 @@ LICENSE = "GPL-3.0-only"
 LIC_FILES_CHKSUM = "file://COPYING;md5=d32239bcb673463ab874e80d47fae504"
 
 SRC_URI = "gitsm://github.com/libretro/RetroArch.git;protocol=https;branch=master"
-SRCREV = "0792144fe3a7b59908b0afdb2c01722e79040360"
-S = "${WORKDIR}/git"
-
-PR = "r1"
+SRCREV = "69a4f0ea1e8aaf442ae4858f2e7f2b31a1776576"
 
 inherit autotools-brokensep
-inherit deploy
 inherit libretro-vulkan-deps
+inherit mime-xdg
 inherit pkgconfig
 inherit retro-overrides
 inherit retroarch-checks
@@ -36,7 +33,7 @@ require include/retroarch-save-strategy.inc
 require include/retroarch-theme.inc
 require include/retroarch-video.inc
 
-DEPENDS = "libxml2"
+DEPENDS += "libxml2"
 
 # Package config
 
@@ -75,7 +72,7 @@ RETROARCH_CPU_PACKAGECONFIG_ARM_DEFAULTS:arm32 = " \
   ${@bb.utils.contains('TUNE_FEATURES', 'callconvention-hard', 'floathard', 'floatsoftfp', d)} \
 "
 
-RETROARCH_CPU_PACKAGECONFIG_DEFAULTS ??=" \
+RETROARCH_CPU_PACKAGECONFIG_DEFAULTS ??= " \
   ${@bb.utils.contains('TUNE_FEATURES', 'core2', 'sse', '', d)} \
   ${@bb.utils.contains('TUNE_FEATURES', 'neon', 'neon', '', d)} \
   ${RETROARCH_CPU_PACKAGECONFIG_ARM_DEFAULTS} \
@@ -83,7 +80,7 @@ RETROARCH_CPU_PACKAGECONFIG_DEFAULTS ??=" \
 
 RETROARCH_SUPPORTED_MENU ??= "${RETROARCH_DEFAULT_MENU_DRIVER}"
 
-RETROARCH_MENU_PACKAGECONFIG_DEFAULTS ??=" \
+RETROARCH_MENU_PACKAGECONFIG_DEFAULTS ??= " \
   ${@bb.utils.contains('RETROARCH_SUPPORTED_MENU', 'materialui', 'menu-materialui', '', d)} \
   ${@bb.utils.contains('RETROARCH_SUPPORTED_MENU', 'ozone', 'menu-ozone', '', d)} \
   ${@bb.utils.contains('RETROARCH_SUPPORTED_MENU', 'rgui', 'menu-rgui', '', d)} \
@@ -169,7 +166,7 @@ PACKAGECONFIG[lto] = ",,"
 PACKAGECONFIG[lua] = "--enable-lua"
 PACKAGECONFIG[mali-fbdev] = "--enable-mali_fbdev"
 PACKAGECONFIG[menu-materialui] = "--enable-materialui,--disable-materialui"
-PACKAGECONFIG[menu-ozone] = "--enable-ozone,--disable-ozone,,retroarch-assets-ozone"
+PACKAGECONFIG[menu-ozone] = "--enable-ozone,--disable-ozone,,retroarch-assets-ozone retroarch-assets-xmb-monochrome"
 PACKAGECONFIG[menu-rgui] = "--enable-rgui,--disable-rgui,,retroarch-assets-rgui"
 PACKAGECONFIG[menu-xmb] = "--enable-xmb,--disable-xmb"
 PACKAGECONFIG[mist] = "--enable-mist"

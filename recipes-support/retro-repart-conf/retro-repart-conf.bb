@@ -9,5 +9,5 @@ inherit systemd
 
 do_install() {
   install -d ${D}${sysconfdir}/repart.d/
-  install -m 0644 ${WORKDIR}/10-home.conf ${D}${sysconfdir}/repart.d/
+  install -m 0644 ${UNPACKDIR}/10-home.conf ${D}${sysconfdir}/repart.d/
 }

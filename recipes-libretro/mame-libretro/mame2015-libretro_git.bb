@@ -1,4 +1,4 @@
-LICENSE = "MAME"
+LICENSE = "LicenseRef-MAME"
 LIC_FILES_CHKSUM = "file://${RETRO_LICENSE_DIR}/MAME;md5=801f80980d171dd6425610833a22dbe6"
 
 require mame.inc

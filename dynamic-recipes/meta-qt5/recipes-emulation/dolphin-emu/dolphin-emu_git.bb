@@ -5,7 +5,6 @@ LIC_FILES_CHKSUM = "file://COPYING;md5=42dac715b05c09ace95c14324cdfd147"
 
 SRC_URI = "gitsm://github.com/dolphin-emu/dolphin.git;protocol=https;branch=master"
 SRCREV = "954f27c5d7289b2b806d0fb94dd105edaa1bb4be"
-S = "${WORKDIR}/git"
 
 inherit cmake_qt5 retro-overrides gettext libretro-version
 require files/dolphin-32bit-configuration.inc
@@ -33,7 +32,7 @@ DEPENDS += " \
 
 FILES:${PN} += "${datadir}/icons"
 
-CCACHE_DISABLE = "1"
+CCACHE_DISABLE = True
 
 EXTRA_OECMAKE += "-DDISTRIBUTOR="${DISTRO_NAME}""
 DEPENDS += "fmt"

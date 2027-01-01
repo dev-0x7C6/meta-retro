@@ -7,7 +7,6 @@ SRCREV = "7.0-Reloaded"
 SRC_URI = "gitsm://gitlab.com/recalbox/recalbox-emulationstation.git;protocol=https;branch=master \
            file://0001-Fixed-missing-string-include.patch \
            "
-S = "${WORKDIR}/git"
 
 DEPENDS = " \
   boost \

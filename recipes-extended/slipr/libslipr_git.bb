@@ -9,7 +9,6 @@ LIC_FILES_CHKSUM = "file://COPYRIGHT;md5=bca0186b14e6b05e338e729f106db727"
 
 SRC_URI = "git://gitlab.freedesktop.org/slirp/libslirp.git;protocol=https;nobranch=1"
 SRCREV = "v4.4.0"
-S = "${WORKDIR}/git"
 
 inherit meson
 

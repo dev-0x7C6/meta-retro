@@ -1,4 +1,4 @@
-LICENSE = "MAME"
+LICENSE = "LicenseRef-MAME"
 LIC_FILES_CHKSUM = "file://README.md;md5=a9c48e15fed578c670fd8e2d8d601b05"
 
 require mame.inc

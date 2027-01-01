@@ -1,7 +1,7 @@
 SUMMARY = "Capcom CPS1 emulator"
 DESCRIPTION = "Capcom CPS1 emulator - Final Burn Alpha libretro port"
 
-LICENSE = "FB-ALPHA"
+LICENSE = "LicenseRef-FB-ALPHA"
 LIC_FILES_CHKSUM = "file://src/license.txt;md5=fb136c22aaaf9c6b9e72228ee036eac6"
 
 inherit libretro

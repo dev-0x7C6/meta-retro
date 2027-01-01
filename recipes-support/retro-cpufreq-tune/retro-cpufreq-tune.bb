@@ -22,10 +22,10 @@ RETRO_CPUPOWER_GOVERNOR ??= "performance"
 
 do_compile() {
 	 sed -e 's#@@RETRO_CPUPOWER_GOVERNOR@@#${RETRO_CPUPOWER_GOVERNOR}#g' \
-         "${WORKDIR}/${BPN}.service.in" > "${WORKDIR}/${BPN}.service"
+         "${UNPACKDIR}/${BPN}.service.in" > "${UNPACKDIR}/${BPN}.service"
 }
 
 do_install() {
 	install -d ${D}${systemd_unitdir}/system
-	install -m 0644 ${WORKDIR}/${BPN}.service ${D}${systemd_unitdir}/system/
+	install -m 0644 ${UNPACKDIR}/${BPN}.service ${D}${systemd_unitdir}/system/
 }
