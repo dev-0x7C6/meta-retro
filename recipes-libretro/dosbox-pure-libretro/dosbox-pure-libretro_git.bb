@@ -12,7 +12,7 @@ PR = "r4"
 LIBRETRO_GIT_REPO = "github.com/libretro/dosbox-pure.git"
 LIBRETRO_GIT_BRANCH = "main"
 
-CCACHE_DISABLE = "1"
+CCACHE_DISABLE = True
 
 export CC = "${HOST_PREFIX}gcc ${HOST_CC_ARCH}${TOOLCHAIN_OPTIONS}"
 export CXX = "${HOST_PREFIX}g++ ${HOST_CC_ARCH}${TOOLCHAIN_OPTIONS}"

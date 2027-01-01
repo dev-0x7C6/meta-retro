@@ -14,6 +14,5 @@ PV = "22.0.0.19-Matrix"
 
 SRCREV = "${PV}"
 SRC_URI = "git://github.com/kodi-game/game.libretro.pcsx-rearmed;nobranch=1;protocol=https"
-S = "${WORKDIR}/git"
 
 KODIADDONNAME = "game.libretro.pcsx-rearmed"

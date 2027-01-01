@@ -1,4 +1,4 @@
-inherit artifact-preview deploy
+inherit artifact-preview
 
 addtask retroarch_config after do_unpack before do_patch
 

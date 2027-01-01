@@ -9,4 +9,3 @@ SRC_URI = "git://github.com/RetroFlag/retroflag-picase.git"
 SRCREV = "742ffbfbf1016b0dc00826c8e9e9f47a35431c48"
 
 PV = "1.0+git${SRCPV}"
-S = "${WORKDIR}/git"

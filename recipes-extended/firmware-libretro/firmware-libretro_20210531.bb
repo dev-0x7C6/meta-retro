@@ -1,14 +1,14 @@
 HOMEPAGE = "https://archive.org/details/system_20190220"
 BUGTRACKER = "https://archive.org/details/system_20190220"
 
-LICENSE = "Proprietary"
+LICENSE = "LicenseRef-Proprietary"
 LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/Proprietary;md5=0557f9d92cf58f2ccdd50f62f8ac0b28"
 
 inherit retroarch-paths allarch
 
 SRC_URI = "https://devwork.space/mirrors/internet-archive/system_20190220/2021-05-31/system.zip"
 SRC_URI[sha256sum] = "a7eedf2c0576a61b8ecd7a6ae09b367c13c4349d5cbd7f8e86c0aa4cb343ddda"
-S = "${WORKDIR}/system"
+S = "${UNPACKDIR}/system"
 
 PACKAGES =+ " \
     ${PN}-3do \
@@ -62,7 +62,7 @@ FILES:${PN}-scummvm = "${RETROARCH_SYSTEM_DIR}/scummvm"
 FILES:${PN}-vice = "${RETROARCH_SYSTEM_DIR}/vice"
 
 # Skip file dependencies for prebuilt binaries
-SKIP_FILEDEPS = "1"
+SKIP_FILEDEPS = True
 
 # Firmware files are generally not ran on the CPU, so they can be
 # allarch despite being architecture specific

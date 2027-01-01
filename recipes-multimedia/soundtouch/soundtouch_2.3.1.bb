@@ -11,4 +11,3 @@ SRC_URI = " \
 "
 SRCREV = "e1f315f5358d9db5cee35a7a2886425489fcefe8"
 PV = "2.3.1"
-S = "${WORKDIR}/git"

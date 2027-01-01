@@ -30,7 +30,7 @@ FILES:${PN}-cursors = "${RETROARCH_DATABASE_CURSORS_DIR}"
 FILES:${PN}-titles = "${RETROARCH_DATABASE_TITLES_DIR}"
 
 FILES:${PN} = ""
-ALLOW_EMPTY:${PN} = "1"
+ALLOW_EMPTY:${PN} = True
 
 do_patch() {
 # FIXME: files with character [ or ] failing at rpm package stage

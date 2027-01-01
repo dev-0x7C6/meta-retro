@@ -8,7 +8,6 @@ inherit cmake_qt5 libretro-version retroarch-paths
 
 SRC_URI = "git://github.com/dev-0x7C6/retro-menu.git;protocol=https;branch=master"
 SRCREV = "c21f262fad2ff150cea32f317febcbe61bc72881"
-S = "${WORKDIR}/git"
 
 PACKAGECONFIG ?= "analyse"
 

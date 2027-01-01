@@ -12,8 +12,6 @@ SRC_URI = " \
 "
 SRCREV = "f157648d1e51878a10e02a8836c1e15aa8c59cc9"
 
-S = "${WORKDIR}/git"
-
 FILES:${PN} += " \
   ${bindir}/cool-retro-term \
   ${datadir}/applications \
